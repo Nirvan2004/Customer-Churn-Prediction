@@ -1,0 +1,15 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Dataset files
+*.csv
+telco_churn.csv
+WA_Fn-UseC_-Telco-Customer-Churn.csv
+
+# OS metadata
+.DS_Store
+Thumbs.db
